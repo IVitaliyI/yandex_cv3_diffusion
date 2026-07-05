@@ -6,7 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "diffusers[torch]>=0.39.0",
+    "ipykernel>=7.3.0",
     "matplotlib>=3.11.0",
+    "pandas>=3.0.3",
     "peft>=0.19.1",
     "python-dotenv>=1.2.2",
     "requests>=2.34.2",
